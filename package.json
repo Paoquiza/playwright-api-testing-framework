@@ -1,0 +1,31 @@
+{
+  "name": "playwright-api-testing-framework",
+  "version": "1.0.0",
+  "description": "API test automation framework using Playwright, TypeScript and Zod schema validation against Restful-Booker API",
+  "author": "Paola Quiroz <paoquiroz@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:auth": "npx playwright test tests/auth/",
+    "test:bookings": "npx playwright test tests/bookings/",
+    "test:schema": "npx playwright test tests/schema/",
+    "test:performance": "npx playwright test tests/performance/",
+    "report": "npx playwright show-report",
+    "lint": "eslint 'src/**/*.ts' 'tests/**/*.ts'",
+    "format": "prettier --write 'src/**/*.ts' 'tests/**/*.ts'"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.4.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "zod": "^3.24.0"
+  }
+}
